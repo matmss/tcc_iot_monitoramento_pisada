@@ -1,3 +1,25 @@
+/*
+ * Visualize a cube which assumes the orientation described in a quaternion
+ * coming from an IMU sensor board.
+ *
+ * Copyright (C) 2011 Fabio Varesano - http://www.varesano.net/
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the version 3 GNU General Public License as
+ * published by the Free Software Foundation.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * Edited by Antonio Hermida Vazquez, Aug 2013.
+ * Modified in 2026: translated to Kotlin, adapted to run on Android, and
+ * changed to read data over Bluetooth instead of a serial port.
+ */
 package com.example.silvio.helloprocessing
 
 import android.Manifest
