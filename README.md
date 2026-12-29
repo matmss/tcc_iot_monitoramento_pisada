@@ -93,3 +93,11 @@ The app is written in Kotlin. It was started in 2019 in Java and moved to Kotlin
 - The 3D viewer is adapted from the FreeIMU quaternion example by [Fabio Varesano](https://www.varesano.net/blog/fabio/ahrs-sensor-fusion-orientation-filter-3d-graphical-rotating-cube), as edited by Antonio Hermida Vazquez in 2013. The original is licensed under GPL version 3.
 - The block's shape comes from Dave Bollinger's Texture Cube example for Processing.
 - The angle formulas follow Sebastian Madgwick's report *An efficient orientation filter for inertial and inertial/magnetic sensor arrays*.
+
+## License
+
+This project is licensed under the GNU General Public License, version 3 only. See [LICENSE](LICENSE) for the full text. You can use, change and share it, but if you distribute it or a modified version, you must make the source available under the same license. It comes with no warranty.
+
+The 3D viewer is a modified version of code that is Copyright (C) 2011 Fabio Varesano. It was changed in 2026 to run in Kotlin on Android and to read data over Bluetooth instead of a serial port.
+
+The Processing library in `app/libs/processing-core.jar` has its own license, the GNU Lesser General Public License (LGPL).
